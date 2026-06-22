@@ -1,0 +1,15 @@
+{
+  "compilerOptions": {
+    "module": "commonjs",
+    "target": "es2023",
+    "outDir": "out",
+    "lib": ["ES2023"],
+    "types": ["node"],
+    "moduleResolution": "bundler",
+    "sourceMap": true,
+    "rootDir": ".",
+    "forceConsistentCasingInFileNames": false
+  },
+  "include": ["src**/*.ts", "extension.ts"],
+  "exclude": [".vscode", "node_modules"]
+}
